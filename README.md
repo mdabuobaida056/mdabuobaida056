@@ -21,7 +21,7 @@
 - 💼 Completed **4 Internships** in ML, Data Science & Full Stack Development
 - 🔭 Currently building: **WhatsApp Chat Analyzer | Sales Dashboard | AI Resume Analyzer**
 - 🌱 Learning: **Deep Learning | NLP | MLOps | GenAI**
-- 💡 CGPA: **8.2 / 10**
+- 💡 CGPA: **8.5 / 10**
 - 👀 Looking for: **Internship & Full-Time roles in AI / Data Science**
 - 📫 Reach me: **abuobaidamd036@gmail.com**
 - ⚡ Fun fact: **I turn raw data into real decisions!**
